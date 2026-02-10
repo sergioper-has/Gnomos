@@ -10,6 +10,7 @@ namespace Gnomos
     {
      protected string nombre;
      protected string color;
+        int vida;
 
     public Gnomo(string nombre, string color)
         {
